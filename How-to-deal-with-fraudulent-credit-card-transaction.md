@@ -1,0 +1,7 @@
+Credit card frauds are very common but not something to take lightly. They can result in huge losses for the person who owns the card and the business that did not detect it. Both the parties must protect themselves from credit card frauds. 
+
+Now there can be multiple measures one can take to do so but the most effective way is hiring a 6ft tall buffed security man with a pair of scanning goggles to detect the slightest sweat on a thief’s face. Wait, where can you get such a man to sit on your website? Well maybe finding such a man is a task but finding the same service isn't. All that you need to do is install a fraud detection system. 
+
+[fraudulent payment detection](https://shield.com/solutions/payment-fraud) cannot get easier. With a good system in place, you can rest assured that someone is watching every single transaction with a magnifying glass and filtering every single particle. 
+
+If I were to suggest one such system to rely on, it would be [SHIELD](https://shield.com/). This is a system I have been familiar with and undoubtedly provide the best credit card fraud solutions along with real time fraud detection. So to answer your question, how do I deal with fraudulent credit card transactions? don’t . Let the security system do it the best way for you.
