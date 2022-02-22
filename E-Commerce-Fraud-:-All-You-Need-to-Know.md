@@ -1,0 +1,3 @@
+[E commerce fraud](https://shield.com/blog/e-commerce-fraud) is any type of fraud that happens on an e-commerce platform. This includes using fake accounts, breaking into existing accounts, and trying to pay for items with stolen credit cards — to name just a few.
+
+Within the e-commerce industry, payment-related attacks are still by far the most popular due to the money involved. But other types of e-commerce fraud such as promo abuse and card testing fraud, which are explained below, are on the rise.
