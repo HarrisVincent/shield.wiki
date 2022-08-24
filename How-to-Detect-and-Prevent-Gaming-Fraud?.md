@@ -5,15 +5,16 @@ However, the business involves great risks and scams, which lead to severe finan
 
 ## **Common online gaming frauds are:**
 
-### * Multiple account fraud
-### * Chargebacks
-### * Credit card fraud
-### * Account takeover
-### * Affiliate fraud
-### * Bonus abuse
+* Multiple account fraud
+* Chargebacks
+* Credit card fraud
+* Account takeover
+* Affiliate fraud
+* Bonus abuse
 
-## **Here are some methods for gaming fraud prevention. **
-**1.Recognize fraudster behavior**: How can you assess the fraudster’s mind? Collecting data and using it to develop a risk score for every user. Collect data on users’ IP addresses, allowing payment data elements, device data, and other datasets. You can also use methods like:
+## Here are some methods for gaming fraud prevention.
+
+**1. Recognize fraudster behavior**: How can you assess the fraudster’s mind? Collecting data and using it to develop a risk score for every user. Collect data on users’ IP addresses, allowing payment data elements, device data, and other datasets. You can also use methods like:
 * Assessing activities
 * Using Password Management Provisions
 * Offering access control management
@@ -38,13 +39,11 @@ However, PCI-DSS compliance is not enough. You need a more sophisticated approac
 **5. Go for KYC Verification checks**: Verification is one of the best gaming fraud prevention solutions. You can choose adaptable KYC checks depending on your customers. Allow your fraud detection software to run a footprint evaluation on users and know which ones need light KYC verification and heavy verification. 
 ### **Simple steps to detect gaming fraud**
 
-*** Use AI to do repetitive work**
-AI can be of great use in online gaming fraud detection. However, AI without bulk data has no power. This is why choosing a reliable partner deeply rooted in the industry is important. AI can help you set higher identity trust for every interaction and prevent chargebacks, promo abuse, and digital payment frauds.
+* **Use AI to do repetitive work**
+AI can be of great use in [online gaming fraud detection](https://shield.com/industries/gaming). However, AI without bulk data has no power. This is why choosing a reliable partner deeply rooted in the industry is important. AI can help you set higher identity trust for every interaction and prevent chargebacks, promo abuse, and digital payment frauds.
 
 * **Track users in real-time**
-
 Live tracking every gamer may be tough. But fraud detection tools can do it for you. They read the movements of your users live, detecting fake accounts.
 
-*** Use ML to study fraudulent behavior**
-
+* **Use ML to study fraudulent behavior**
 You cannot imagine the methods fraudsters adopt. However, your fraud detection software should learn to stay ahead of such activities every time a fraud is detected. Use AI and ML to ensure successful identity fraud. Using these methods, you can detect and prevent gaming fraud.
